@@ -6,6 +6,7 @@
 * Все на Python с использованием лучших workflow компонент типа Celery
 * Отлично масштабируется
 * Отлично расширяется
+* Может управлять облачной инфраструктурой из коробки
 * Встроенный UI
 
 [Обзорная статья на Medium](https://medium.com/airbnb-engineering/airflow-a-workflow-management-platform-46318b977fd8)
